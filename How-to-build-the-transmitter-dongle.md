@@ -15,6 +15,6 @@
 4. Flash the Arduino with the Code provided in /ArduinoTransmitter/
 5. Test it and only proceed if it works
 6. Fill the bottom of the Case with hotglue
-7. Out the Arduino and module in there(see picture below)
+7. Put the Arduino and module in there(see picture below)
 6. Glue the lid on
 ![20250216_133111](https://github.com/user-attachments/assets/ac1ac604-1911-4b2e-a8cc-f378b5f938f0)
